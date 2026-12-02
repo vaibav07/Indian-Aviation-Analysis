@@ -1,0 +1,352 @@
+airline,start,length,season,year,mean_otp,type
+Air India,2023-06-10,5,monsoon,2023,39.7,sustained
+Air India,2023-06-28,1,monsoon,2023,60.4,isolated
+Air India,2023-07-08,1,monsoon,2023,57.1,isolated
+Air India,2023-07-20,5,monsoon,2023,55.8,sustained
+Air India,2023-07-28,1,monsoon,2023,58.2,isolated
+Air India,2023-08-11,1,monsoon,2023,64.2,isolated
+Air India,2023-10-23,1,post_monsoon,2023,50.0,isolated
+Air India,2023-11-04,1,post_monsoon,2023,61.2,isolated
+Air India,2023-11-07,1,post_monsoon,2023,57.3,isolated
+Air India,2023-11-10,2,post_monsoon,2023,54.0,short (2 days)
+Air India,2023-11-16,1,post_monsoon,2023,61.3,isolated
+Air India,2023-11-18,4,post_monsoon,2023,60.75,sustained
+Air India,2023-11-26,3,post_monsoon,2023,60.9,sustained
+Air India,2023-11-30,4,post_monsoon,2023,45.925,sustained
+Air India,2023-12-06,3,winter_fog,2023,49.53333333333333,sustained
+Air India,2023-12-15,1,winter_fog,2023,47.9,isolated
+Air India,2023-12-18,5,winter_fog,2023,56.660000000000004,sustained
+Air India,2023-12-25,6,winter_fog,2023,45.48333333333333,sustained
+Air India,2024-01-01,2,winter_fog,2024,57.2,short (2 days)
+Air India,2024-01-04,3,winter_fog,2024,60.666666666666664,sustained
+Air India,2024-01-08,1,winter_fog,2024,47.6,isolated
+Air India,2024-01-10,16,winter_fog,2024,46.625,sustained
+Air India,2024-01-27,1,winter_fog,2024,63.3,isolated
+Air India,2024-01-29,9,winter_fog,2024,47.400000000000006,sustained
+Air India,2024-02-09,7,winter_fog,2024,55.94285714285714,sustained
+Air India,2024-02-19,1,winter_fog,2024,56.1,isolated
+Air India,2024-02-23,3,winter_fog,2024,59.833333333333336,sustained
+Air India,2024-03-01,2,summer,2024,59.85,short (2 days)
+Air India,2024-03-07,1,summer,2024,61.9,isolated
+Air India,2024-05-11,1,summer,2024,46.2,isolated
+Air India,2024-05-13,1,summer,2024,62.8,isolated
+Air India,2024-05-29,4,summer,2024,61.099999999999994,sustained
+Air India,2024-06-10,1,monsoon,2024,58.4,isolated
+Air India,2024-06-12,1,monsoon,2024,63.8,isolated
+Air India,2024-06-15,1,monsoon,2024,54.6,isolated
+Air India,2024-06-26,1,monsoon,2024,37.8,isolated
+Air India,2024-06-29,1,monsoon,2024,55.1,isolated
+Air India,2024-07-01,1,monsoon,2024,58.8,isolated
+Air India,2024-07-03,13,monsoon,2024,54.43076923076922,sustained
+Air India,2024-07-19,8,monsoon,2024,54.775000000000006,sustained
+Air India,2024-08-01,1,monsoon,2024,57.5,isolated
+Air India,2024-08-03,1,monsoon,2024,57.5,isolated
+Air India,2024-08-10,2,monsoon,2024,59.4,short (2 days)
+Air India,2024-08-13,2,monsoon,2024,57.95,short (2 days)
+Air India,2024-08-30,1,monsoon,2024,47.9,isolated
+Air India,2024-09-12,2,monsoon,2024,60.95,short (2 days)
+Air India,2024-09-15,1,monsoon,2024,61.5,isolated
+Air India,2024-09-25,1,monsoon,2024,64.2,isolated
+Air India,2024-10-18,2,post_monsoon,2024,62.849999999999994,short (2 days)
+Air India,2024-10-21,1,post_monsoon,2024,63.4,isolated
+Air India,2024-10-28,1,post_monsoon,2024,63.9,isolated
+Air India,2024-11-12,8,post_monsoon,2024,48.0125,sustained
+Air India,2024-11-25,1,post_monsoon,2024,62.9,isolated
+Air India,2024-12-01,1,winter_fog,2024,58.4,isolated
+Air India,2024-12-05,1,winter_fog,2024,63.9,isolated
+Air India,2024-12-08,2,winter_fog,2024,61.8,short (2 days)
+Air India,2025-01-04,1,winter_fog,2025,51.2,isolated
+Air India,2025-02-20,1,winter_fog,2025,62.2,isolated
+Air India,2025-04-08,2,summer,2025,63.6,short (2 days)
+Air India,2025-04-11,8,summer,2025,57.212500000000006,sustained
+Air India,2025-04-20,1,summer,2025,59.7,isolated
+Air India,2025-04-28,1,summer,2025,62.6,isolated
+Air India,2025-05-25,2,summer,2025,55.3,short (2 days)
+Air India,2025-06-13,1,monsoon,2025,60.9,isolated
+Air India,2025-06-15,14,monsoon,2025,61.96428571428571,sustained
+Air India,2025-08-18,1,monsoon,2025,63.2,isolated
+Air India,2025-09-15,1,monsoon,2025,60.9,isolated
+Air India,2025-09-17,1,monsoon,2025,63.8,isolated
+Air India,2025-09-28,1,monsoon,2025,61.7,isolated
+Air India,2025-10-31,1,post_monsoon,2025,56.0,isolated
+Air India,2025-11-04,2,post_monsoon,2025,62.25,short (2 days)
+Air India,2025-11-07,1,post_monsoon,2025,49.6,isolated
+Air India,2025-11-17,1,post_monsoon,2025,64.2,isolated
+Air India,2025-11-25,2,post_monsoon,2025,61.95,short (2 days)
+Air India,2025-11-28,2,post_monsoon,2025,63.3,short (2 days)
+Air India,2025-12-12,1,winter_fog,2025,59.6,isolated
+Air India,2025-12-14,6,winter_fog,2025,51.28333333333333,sustained
+Air India,2025-12-22,1,winter_fog,2025,63.4,isolated
+Air India,2026-01-18,2,winter_fog,2026,59.65,short (2 days)
+Air India,2026-01-27,4,winter_fog,2026,62.5,sustained
+Air India,2026-02-05,1,winter_fog,2026,54.5,isolated
+Air India,2026-02-08,2,winter_fog,2026,59.05,short (2 days)
+Air India,2026-02-12,1,winter_fog,2026,59.3,isolated
+Air India,2026-02-17,3,winter_fog,2026,61.20000000000001,sustained
+Air India,2026-02-23,1,winter_fog,2026,62.7,isolated
+Air India,2026-03-15,2,summer,2026,61.32,short (2 days)
+Air India,2026-05-01,2,summer,2026,57.54,short (2 days)
+Akasa Air,2023-06-11,1,monsoon,2023,62.8,isolated
+Akasa Air,2023-07-26,2,monsoon,2023,66.65,short (2 days)
+Akasa Air,2023-08-03,1,monsoon,2023,63.4,isolated
+Akasa Air,2023-08-10,1,monsoon,2023,64.3,isolated
+Akasa Air,2023-11-04,1,post_monsoon,2023,61.2,isolated
+Akasa Air,2023-11-06,2,post_monsoon,2023,62.8,short (2 days)
+Akasa Air,2023-11-10,1,post_monsoon,2023,60.3,isolated
+Akasa Air,2023-11-16,1,post_monsoon,2023,46.4,isolated
+Akasa Air,2023-11-21,1,post_monsoon,2023,68.1,isolated
+Akasa Air,2023-12-01,1,winter_fog,2023,68.1,isolated
+Akasa Air,2023-12-07,1,winter_fog,2023,68.1,isolated
+Akasa Air,2023-12-18,1,winter_fog,2023,59.7,isolated
+Akasa Air,2023-12-25,5,winter_fog,2023,57.660000000000004,sustained
+Akasa Air,2024-01-02,1,winter_fog,2024,65.3,isolated
+Akasa Air,2024-01-12,5,winter_fog,2024,60.519999999999996,sustained
+Akasa Air,2024-01-23,1,winter_fog,2024,59.7,isolated
+Akasa Air,2024-01-26,1,winter_fog,2024,66.7,isolated
+Akasa Air,2024-01-31,2,winter_fog,2024,62.3,short (2 days)
+Akasa Air,2024-02-06,1,winter_fog,2024,43.1,isolated
+Akasa Air,2024-02-10,1,winter_fog,2024,63.0,isolated
+Akasa Air,2024-02-15,1,winter_fog,2024,60.6,isolated
+Akasa Air,2024-02-23,2,winter_fog,2024,61.1,short (2 days)
+Akasa Air,2024-03-02,1,summer,2024,60.6,isolated
+Akasa Air,2024-05-13,1,summer,2024,65.4,isolated
+Akasa Air,2024-06-01,1,monsoon,2024,66.6,isolated
+Akasa Air,2024-06-10,1,monsoon,2024,66.7,isolated
+Akasa Air,2024-06-13,1,monsoon,2024,67.1,isolated
+Akasa Air,2024-06-26,1,monsoon,2024,56.4,isolated
+Akasa Air,2024-06-29,1,monsoon,2024,63.9,isolated
+Akasa Air,2024-07-01,1,monsoon,2024,58.1,isolated
+Akasa Air,2024-07-07,3,monsoon,2024,59.96666666666667,sustained
+Akasa Air,2024-07-11,5,monsoon,2024,51.82000000000001,sustained
+Akasa Air,2024-07-18,8,monsoon,2024,57.725,sustained
+Akasa Air,2024-08-01,1,monsoon,2024,61.6,isolated
+Akasa Air,2024-08-03,1,monsoon,2024,61.6,isolated
+Akasa Air,2024-08-09,1,monsoon,2024,60.3,isolated
+Akasa Air,2024-08-14,1,monsoon,2024,59.5,isolated
+Akasa Air,2024-08-17,1,monsoon,2024,55.6,isolated
+Akasa Air,2024-09-03,1,monsoon,2024,56.5,isolated
+Akasa Air,2024-09-05,3,monsoon,2024,61.63333333333333,sustained
+Akasa Air,2024-09-10,7,monsoon,2024,52.357142857142854,sustained
+Akasa Air,2024-09-21,1,monsoon,2024,58.9,isolated
+Akasa Air,2024-09-23,8,monsoon,2024,58.975,sustained
+Akasa Air,2024-10-06,5,post_monsoon,2024,64.3,sustained
+Akasa Air,2024-10-16,8,post_monsoon,2024,59.0875,sustained
+Akasa Air,2024-10-27,3,post_monsoon,2024,59.1,sustained
+Akasa Air,2024-11-02,1,post_monsoon,2024,62.5,isolated
+Akasa Air,2024-11-10,2,post_monsoon,2024,60.0,short (2 days)
+Akasa Air,2024-11-13,11,post_monsoon,2024,59.76363636363636,sustained
+Akasa Air,2024-11-25,2,post_monsoon,2024,58.25,short (2 days)
+Akasa Air,2024-11-29,1,post_monsoon,2024,67.9,isolated
+Akasa Air,2024-12-01,9,winter_fog,2024,55.58888888888889,sustained
+Akasa Air,2024-12-11,3,winter_fog,2024,47.76666666666667,sustained
+Akasa Air,2024-12-16,1,winter_fog,2024,52.7,isolated
+Akasa Air,2024-12-18,2,winter_fog,2024,59.150000000000006,short (2 days)
+Akasa Air,2024-12-22,1,winter_fog,2024,63.0,isolated
+Akasa Air,2024-12-27,1,winter_fog,2024,62.7,isolated
+Akasa Air,2024-12-29,1,winter_fog,2024,61.4,isolated
+Akasa Air,2025-01-03,2,winter_fog,2025,46.45,short (2 days)
+Akasa Air,2025-01-06,2,winter_fog,2025,55.3,short (2 days)
+Akasa Air,2025-02-17,1,winter_fog,2025,63.2,isolated
+Akasa Air,2025-02-20,1,winter_fog,2025,48.7,isolated
+Akasa Air,2025-02-24,1,winter_fog,2025,64.4,isolated
+Akasa Air,2025-03-05,1,summer,2025,67.9,isolated
+Akasa Air,2025-04-08,1,summer,2025,67.1,isolated
+Akasa Air,2025-04-16,2,summer,2025,63.65,short (2 days)
+Akasa Air,2025-05-07,1,summer,2025,64.2,isolated
+Akasa Air,2025-05-21,2,summer,2025,65.3,short (2 days)
+Akasa Air,2025-05-26,1,summer,2025,61.4,isolated
+Akasa Air,2025-05-28,2,summer,2025,65.7,short (2 days)
+Akasa Air,2025-06-01,1,monsoon,2025,61.9,isolated
+Akasa Air,2025-06-16,1,monsoon,2025,64.7,isolated
+Akasa Air,2025-07-21,1,monsoon,2025,61.7,isolated
+Akasa Air,2025-08-19,1,monsoon,2025,59.3,isolated
+Akasa Air,2025-09-15,1,monsoon,2025,47.4,isolated
+Akasa Air,2025-11-02,3,post_monsoon,2025,59.0,sustained
+Akasa Air,2025-11-07,1,post_monsoon,2025,61.6,isolated
+Akasa Air,2025-11-24,2,post_monsoon,2025,59.5,short (2 days)
+Akasa Air,2025-11-28,1,post_monsoon,2025,61.6,isolated
+Akasa Air,2025-12-03,1,winter_fog,2025,42.5,isolated
+Akasa Air,2025-12-07,4,winter_fog,2025,54.925,sustained
+Akasa Air,2025-12-12,16,winter_fog,2025,54.543749999999996,sustained
+Akasa Air,2025-12-29,2,winter_fog,2025,54.65,short (2 days)
+Akasa Air,2026-01-02,22,winter_fog,2026,53.376363636363635,sustained
+Akasa Air,2026-01-26,1,winter_fog,2026,66.7,isolated
+Akasa Air,2026-02-01,1,winter_fog,2026,63.4,isolated
+Akasa Air,2026-02-03,1,winter_fog,2026,53.0,isolated
+Akasa Air,2026-02-07,1,winter_fog,2026,67.09,isolated
+Akasa Air,2026-02-09,1,winter_fog,2026,61.7,isolated
+Akasa Air,2026-02-18,6,winter_fog,2026,62.85,sustained
+Akasa Air,2026-04-18,1,summer,2026,52.83,isolated
+Akasa Air,2026-05-01,1,summer,2026,51.06,isolated
+Akasa Air,2026-06-13,1,monsoon,2026,57.95,isolated
+Akasa Air,2026-07-06,1,monsoon,2026,58.54,isolated
+Indigo,2023-08-05,1,monsoon,2023,61.7,isolated
+Indigo,2023-11-19,1,post_monsoon,2023,69.8,isolated
+Indigo,2023-11-30,1,post_monsoon,2023,69.8,isolated
+Indigo,2023-12-04,1,winter_fog,2023,63.7,isolated
+Indigo,2023-12-06,3,winter_fog,2023,62.699999999999996,sustained
+Indigo,2023-12-23,1,winter_fog,2023,70.9,isolated
+Indigo,2023-12-25,6,winter_fog,2023,55.23333333333333,sustained
+Indigo,2024-01-01,3,winter_fog,2024,64.83333333333333,sustained
+Indigo,2024-01-05,2,winter_fog,2024,70.55000000000001,short (2 days)
+Indigo,2024-01-08,3,winter_fog,2024,66.2,sustained
+Indigo,2024-01-12,10,winter_fog,2024,43.02,sustained
+Indigo,2024-01-23,3,winter_fog,2024,68.06666666666666,sustained
+Indigo,2024-01-30,5,winter_fog,2024,60.28000000000001,sustained
+Indigo,2024-02-05,2,winter_fog,2024,69.75,short (2 days)
+Indigo,2024-02-13,2,winter_fog,2024,71.6,short (2 days)
+Indigo,2024-02-24,1,winter_fog,2024,69.7,isolated
+Indigo,2024-03-02,1,summer,2024,67.7,isolated
+Indigo,2024-03-04,1,summer,2024,69.0,isolated
+Indigo,2024-04-25,1,summer,2024,71.7,isolated
+Indigo,2024-04-27,1,summer,2024,71.9,isolated
+Indigo,2024-05-01,1,summer,2024,69.8,isolated
+Indigo,2024-05-09,3,summer,2024,65.76666666666667,sustained
+Indigo,2024-05-14,1,summer,2024,67.1,isolated
+Indigo,2024-05-29,1,summer,2024,69.4,isolated
+Indigo,2024-06-10,1,monsoon,2024,71.2,isolated
+Indigo,2024-06-21,1,monsoon,2024,70.5,isolated
+Indigo,2024-06-26,1,monsoon,2024,58.4,isolated
+Indigo,2024-06-29,1,monsoon,2024,59.5,isolated
+Indigo,2024-07-01,9,monsoon,2024,65.77777777777777,sustained
+Indigo,2024-07-12,16,monsoon,2024,59.96875,sustained
+Indigo,2024-07-31,2,monsoon,2024,65.45,short (2 days)
+Indigo,2024-08-03,2,monsoon,2024,61.5,short (2 days)
+Indigo,2024-08-08,7,monsoon,2024,67.8,sustained
+Indigo,2024-08-16,2,monsoon,2024,71.1,short (2 days)
+Indigo,2024-08-19,1,monsoon,2024,69.1,isolated
+Indigo,2024-08-30,4,monsoon,2024,68.6,sustained
+Indigo,2024-09-05,2,monsoon,2024,71.8,short (2 days)
+Indigo,2024-09-12,3,monsoon,2024,65.36666666666666,sustained
+Indigo,2024-09-16,1,monsoon,2024,70.2,isolated
+Indigo,2024-09-20,1,monsoon,2024,71.3,isolated
+Indigo,2024-09-25,4,monsoon,2024,59.4,sustained
+Indigo,2024-09-30,1,monsoon,2024,71.7,isolated
+Indigo,2024-10-05,1,post_monsoon,2024,54.0,isolated
+Indigo,2024-10-09,1,post_monsoon,2024,71.5,isolated
+Indigo,2024-10-15,5,post_monsoon,2024,65.22,sustained
+Indigo,2024-10-21,1,post_monsoon,2024,68.0,isolated
+Indigo,2024-10-23,1,post_monsoon,2024,68.1,isolated
+Indigo,2024-10-28,2,post_monsoon,2024,71.7,short (2 days)
+Indigo,2024-11-11,5,post_monsoon,2024,64.08,sustained
+Indigo,2024-11-18,1,post_monsoon,2024,69.3,isolated
+Indigo,2024-11-26,1,post_monsoon,2024,71.3,isolated
+Indigo,2024-12-02,1,winter_fog,2024,69.1,isolated
+Indigo,2024-12-07,2,winter_fog,2024,68.85,short (2 days)
+Indigo,2024-12-11,3,winter_fog,2024,68.83333333333333,sustained
+Indigo,2024-12-21,1,winter_fog,2024,69.4,isolated
+Indigo,2024-12-27,1,winter_fog,2024,70.9,isolated
+Indigo,2025-01-03,5,winter_fog,2025,66.08000000000001,sustained
+Indigo,2025-02-20,1,winter_fog,2025,68.7,isolated
+Indigo,2025-04-09,4,summer,2025,67.725,sustained
+Indigo,2025-04-15,4,summer,2025,66.775,sustained
+Indigo,2025-05-02,1,summer,2025,65.3,isolated
+Indigo,2025-05-25,2,summer,2025,67.55,short (2 days)
+Indigo,2025-08-14,1,monsoon,2025,70.5,isolated
+Indigo,2025-08-19,1,monsoon,2025,71.4,isolated
+Indigo,2025-09-15,1,monsoon,2025,69.7,isolated
+Indigo,2025-10-29,1,post_monsoon,2025,64.2,isolated
+Indigo,2025-10-31,2,post_monsoon,2025,67.75,short (2 days)
+Indigo,2025-11-03,7,post_monsoon,2025,62.74285714285715,sustained
+Indigo,2025-11-14,1,post_monsoon,2025,69.8,isolated
+Indigo,2025-11-21,2,post_monsoon,2025,68.25,short (2 days)
+Indigo,2025-11-24,10,post_monsoon,2025,49.35,sustained
+Indigo,2025-12-15,13,winter_fog,2025,58.68461538461539,sustained
+Indigo,2025-12-29,2,winter_fog,2025,68.0,short (2 days)
+Indigo,2026-01-01,12,winter_fog,2026,60.32416666666668,sustained
+Indigo,2026-01-14,2,winter_fog,2026,66.55000000000001,short (2 days)
+Indigo,2026-01-17,3,winter_fog,2026,65.16666666666667,sustained
+Indigo,2026-01-23,1,winter_fog,2026,68.5,isolated
+Indigo,2026-01-27,1,winter_fog,2026,71.9,isolated
+Indigo,2026-02-02,1,winter_fog,2026,70.4,isolated
+Indigo,2026-02-07,3,winter_fog,2026,67.36666666666666,sustained
+Indigo,2026-05-04,1,summer,2026,71.4,isolated
+Spicejet,2023-03-31,1,summer,2023,47.2,isolated
+Spicejet,2023-05-26,2,summer,2023,44.0,short (2 days)
+Spicejet,2023-05-30,1,summer,2023,51.2,isolated
+Spicejet,2023-06-02,1,monsoon,2023,41.3,isolated
+Spicejet,2023-06-12,1,monsoon,2023,42.2,isolated
+Spicejet,2023-07-08,1,monsoon,2023,49.3,isolated
+Spicejet,2023-07-17,1,monsoon,2023,45.6,isolated
+Spicejet,2023-10-13,1,post_monsoon,2023,50.0,isolated
+Spicejet,2023-10-16,2,post_monsoon,2023,48.150000000000006,short (2 days)
+Spicejet,2023-10-20,1,post_monsoon,2023,40.2,isolated
+Spicejet,2023-10-26,1,post_monsoon,2023,38.5,isolated
+Spicejet,2023-10-30,2,post_monsoon,2023,38.099999999999994,short (2 days)
+Spicejet,2023-11-02,1,post_monsoon,2023,39.2,isolated
+Spicejet,2023-12-06,1,winter_fog,2023,47.1,isolated
+Spicejet,2023-12-12,1,winter_fog,2023,51.1,isolated
+Spicejet,2023-12-18,1,winter_fog,2023,51.2,isolated
+Spicejet,2023-12-22,1,winter_fog,2023,51.1,isolated
+Spicejet,2023-12-25,5,winter_fog,2023,46.78,sustained
+Spicejet,2024-01-14,3,winter_fog,2024,42.68,sustained
+Spicejet,2024-01-20,3,winter_fog,2024,42.166666666666664,sustained
+Spicejet,2024-01-26,1,winter_fog,2024,51.1,isolated
+Spicejet,2024-01-30,3,winter_fog,2024,46.666666666666664,sustained
+Spicejet,2024-02-04,1,winter_fog,2024,48.6,isolated
+Spicejet,2024-03-19,1,summer,2024,51.2,isolated
+Spicejet,2024-03-30,1,summer,2024,50.6,isolated
+Spicejet,2024-05-31,1,summer,2024,50.9,isolated
+Spicejet,2024-06-15,1,monsoon,2024,50.8,isolated
+Spicejet,2024-06-20,3,monsoon,2024,45.1,sustained
+Spicejet,2024-06-24,3,monsoon,2024,41.49999999999999,sustained
+Spicejet,2024-06-29,1,monsoon,2024,50.8,isolated
+Spicejet,2024-07-01,2,monsoon,2024,37.3,short (2 days)
+Spicejet,2024-07-04,7,monsoon,2024,38.5,sustained
+Spicejet,2024-07-12,1,monsoon,2024,34.8,isolated
+Spicejet,2024-07-14,4,monsoon,2024,37.525,sustained
+Spicejet,2024-07-19,8,monsoon,2024,39.2125,sustained
+Spicejet,2024-08-01,1,monsoon,2024,43.2,isolated
+Spicejet,2024-08-03,1,monsoon,2024,43.2,isolated
+Spicejet,2024-08-07,1,monsoon,2024,50.0,isolated
+Spicejet,2024-08-10,3,monsoon,2024,38.9,sustained
+Spicejet,2024-08-19,1,monsoon,2024,51.0,isolated
+Spicejet,2024-08-29,12,monsoon,2024,40.64166666666666,sustained
+Spicejet,2024-09-12,5,monsoon,2024,49.480000000000004,sustained
+Spicejet,2024-09-18,1,monsoon,2024,48.5,isolated
+Spicejet,2024-09-20,1,monsoon,2024,48.7,isolated
+Spicejet,2024-11-13,1,post_monsoon,2024,48.4,isolated
+Spicejet,2024-11-18,1,post_monsoon,2024,44.8,isolated
+Spicejet,2024-12-09,1,winter_fog,2024,39.3,isolated
+Spicejet,2024-12-13,1,winter_fog,2024,50.8,isolated
+Spicejet,2025-01-04,1,winter_fog,2025,45.6,isolated
+Spicejet,2025-01-06,1,winter_fog,2025,46.9,isolated
+Spicejet,2025-02-01,1,winter_fog,2025,50.9,isolated
+Spicejet,2025-04-09,1,summer,2025,44.7,isolated
+Spicejet,2025-04-12,1,summer,2025,50.9,isolated
+Spicejet,2025-05-05,1,summer,2025,50.0,isolated
+Spicejet,2025-05-21,2,summer,2025,39.5,short (2 days)
+Spicejet,2025-05-25,3,summer,2025,32.699999999999996,sustained
+Spicejet,2025-05-29,1,summer,2025,51.2,isolated
+Spicejet,2025-06-02,1,monsoon,2025,50.0,isolated
+Spicejet,2025-06-19,1,monsoon,2025,47.2,isolated
+Spicejet,2025-10-30,1,post_monsoon,2025,50.0,isolated
+Spicejet,2025-11-07,1,post_monsoon,2025,50.7,isolated
+Spicejet,2025-12-15,1,winter_fog,2025,48.8,isolated
+Spicejet,2025-12-17,2,winter_fog,2025,48.525,short (2 days)
+Spicejet,2026-02-12,1,winter_fog,2026,51.1,isolated
+Spicejet,2026-02-28,1,winter_fog,2026,50.6,isolated
+Spicejet,2026-03-04,1,summer,2026,50.6,isolated
+Spicejet,2026-03-10,2,summer,2026,48.1,short (2 days)
+Spicejet,2026-03-14,1,summer,2026,50.6,isolated
+Spicejet,2026-03-16,4,summer,2026,43.2,sustained
+Spicejet,2026-03-25,7,summer,2026,48.74285714285715,sustained
+Spicejet,2026-04-02,2,summer,2026,48.45,short (2 days)
+Spicejet,2026-04-07,3,summer,2026,50.64666666666667,sustained
+Spicejet,2026-04-11,1,summer,2026,45.3,isolated
+Spicejet,2026-04-14,7,summer,2026,43.6857142857143,sustained
+Spicejet,2026-04-22,2,summer,2026,45.6,short (2 days)
+Spicejet,2026-04-25,17,summer,2026,44.61176470588235,sustained
+Spicejet,2026-05-13,4,summer,2026,46.325,sustained
+Spicejet,2026-05-22,2,summer,2026,40.4,short (2 days)
+Spicejet,2026-05-25,14,summer,2026,44.221428571428575,sustained
+Spicejet,2026-06-09,1,monsoon,2026,41.2,isolated
+Spicejet,2026-06-13,1,monsoon,2026,41.7,isolated
+Spicejet,2026-06-17,3,monsoon,2026,48.56666666666666,sustained
+Spicejet,2026-06-23,3,monsoon,2026,46.1,sustained
+Spicejet,2026-06-27,1,monsoon,2026,48.3,isolated
+Spicejet,2026-06-30,5,monsoon,2026,46.67999999999999,sustained
+Spicejet,2026-07-06,2,monsoon,2026,47.349999999999994,short (2 days)
+Spicejet,2026-07-09,3,monsoon,2026,42.2,sustained
+Spicejet,2026-07-13,2,monsoon,2026,46.65,short (2 days)
+Spicejet,2026-07-19,9,monsoon,2026,46.833333333333336,sustained

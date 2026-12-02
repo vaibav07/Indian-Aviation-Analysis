@@ -1,0 +1,7 @@
+model,precision,recall,F1,ROC_AUC
+Baseline: bad today = bad yesterday,0.708,0.706,0.707,
+"LogReg, all features",0.561,0.865,0.68,0.914
+"LogReg, PCA 2 components",0.481,0.837,0.611,0.874
+"RandomForest, all features",0.576,0.841,0.684,0.901
+"RandomForest, PCA 2 components",0.484,0.73,0.582,0.833
+"Neural network (MLP (8,), alpha=1.0), mean of 5 runs",0.546,0.873,0.672,0.917

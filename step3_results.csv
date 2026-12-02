@@ -1,0 +1,9 @@
+airline,days,chi2,p_value,cramers_V,significant_5pct
+Air Asia,538,98.0,4.12e-21,0.427,True
+Akasa Air,1120,141.1,2.19e-30,0.355,True
+Indigo,1120,102.6,4.37e-22,0.303,True
+Vistara,539,41.6,4.80e-09,0.278,True
+Air India,1117,76.3,1.88e-16,0.261,True
+Spicejet,1120,41.6,4.77e-09,0.193,True
+GoAir,577,13.5,3.67e-03,0.153,True
+Alliance Air,760,0.6,9.02e-01,0.028,False

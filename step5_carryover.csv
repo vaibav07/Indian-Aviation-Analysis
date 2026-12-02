@@ -1,0 +1,5 @@
+airline,day_pairs,overall_bad_rate,P(bad|bad yesterday),CI95_low,CI95_high,P(bad|good yesterday),lift_vs_overall,odds_ratio,recovery_rate(next day good)
+Indigo,1076,0.201,0.662,0.598,0.725,0.087,3.3,20.6,0.338
+Air India,1071,0.199,0.63,0.565,0.694,0.09,3.17,17.2,0.37
+Spicejet,1076,0.191,0.61,0.544,0.676,0.089,3.2,16.0,0.39
+Akasa Air,1076,0.201,0.592,0.526,0.657,0.101,2.95,12.8,0.408

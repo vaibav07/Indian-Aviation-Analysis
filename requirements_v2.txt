@@ -1,0 +1,12 @@
+pandas>=1.5
+numpy>=1.23
+scipy>=1.9
+scikit-learn>=1.2
+matplotlib>=3.6
+streamlit>=1.30
+joblib>=1.2
+statsmodels>=0.14
+hmmlearn>=0.3
+holidays>=0.40
+shap>=0.44
+requests>=2.28

@@ -1,0 +1,2 @@
+model,test_AUC_observed,persistence_AUC,null_mean_AUC,null_95pct_AUC,null_max_AUC,permutation_p,n_permutations,block_days
+LogReg (base features),0.9135344145304304,0.8864961031295693,0.5195783867895422,0.8024303459562423,0.8729828162099078,0.0033222591362126247,300,14

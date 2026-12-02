@@ -1,0 +1,5 @@
+features,ROC_AUC,F1
+airline + season + day_of_week,0.601,0.36
++ load_factor,0.611,0.365
++ prev_otp,0.897,0.661
++ roll7_prev,0.914,0.68

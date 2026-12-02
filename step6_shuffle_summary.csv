@@ -1,0 +1,7 @@
+model,shuffle,metric,real_score,runs,shuffled_mean,shuffled_95th,shuffled_max,p_value
+LogReg,A: random labels,ROC_AUC,0.914,300,0.491,0.713,0.814,0.0033
+LogReg,A: random labels,F1,0.68,300,0.3,0.456,0.524,0.0033
+LogReg,B: shifted labels (spells kept),ROC_AUC,0.914,300,0.395,0.724,0.86,0.0033
+LogReg,B: shifted labels (spells kept),F1,0.68,300,0.231,0.447,0.553,0.0033
+RandomForest,A: random labels,ROC_AUC,0.901,60,0.501,0.605,0.729,0.0164
+RandomForest,A: random labels,F1,0.684,60,0.239,0.331,0.499,0.0164

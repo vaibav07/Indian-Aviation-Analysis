@@ -1,0 +1,5 @@
+group,airlines,model,test_days,bad_rate_test,AUC_with_season,F1_with_season,AUC_without_season,season_AUC_gain,gain_CI95_low,gain_CI95_high
+High exposure,"Akasa Air, Air India",LogReg,639,0.155,0.89,0.577,0.888,0.002,-0.0012,0.0076
+High exposure,"Akasa Air, Air India",RandomForest,639,0.155,0.886,0.584,0.873,0.0127,-0.0009,0.0283
+Low exposure,"Indigo, Spicejet",LogReg,644,0.295,0.925,0.742,0.927,-0.0015,-0.0051,0.002
+Low exposure,"Indigo, Spicejet",RandomForest,644,0.295,0.902,0.738,0.918,-0.0156,-0.0322,0.0009
