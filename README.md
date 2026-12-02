@@ -15,7 +15,7 @@ In this project, we define a "bad day" as any day an airline's On-Time Performan
 
 
 
-** 2. Key Takeaways from the Data**
+**2. Key Takeaways from the Data**
 
 - Recent momentum matters more than the calendar: Yesterday's OTP (prev_otp) and the 7-day rolling average (roll7_prev) carry almost all of the predictive signal. Once the model knows how an airline performed over the past week, knowing the season, day of the week, or passenger load factor adds almost nothing new.
 - Simple beats complex: A clean Logistic Regression model (0.914 ROC-AUC) beat Random Forest, a tuned Neural Network, and a simple "bad yesterday" rule—proving that the underlying signal is largely linear.
